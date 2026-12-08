@@ -42,6 +42,14 @@ h2 {
   text-decoration: underline;
 }
 
+section + section {
+  margin-top: 4rem;
+}
+
+section:target {
+  scroll-margin-top: 1.5rem;
+}
+
 .poem {
       white-space: normal;
 }
